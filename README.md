@@ -1,4 +1,4 @@
-DairyHub is a web-based dairy billing management system built using HTML, CSS, JavaScript, Tailwind CSS, and Firebase Firestore. 
+DairyHub is a web-based dairy billing management system built using HTML, CSS, JavaScript, and Firebase . 
 It automates cow and buffalo milk billing by calculating payments based on FAT and SNF values, generating weekly bills, managing farmer records, and storing 
 data securely in the cloud. The system provides a responsive interface, automatic calculations, balance tracking, and print-friendly bill generation, helping
 dairy owners reduce manual work and improve billing accuracy.
